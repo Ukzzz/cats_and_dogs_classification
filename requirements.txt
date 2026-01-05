@@ -1,0 +1,28 @@
+# Core Dependencies
+tensorflow>=2.0
+keras
+
+# Data Processing
+numpy
+pandas
+pillow
+opencv-python
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine Learning Utilities
+scikit-learn
+
+# Dataset Access
+kaggle
+
+# Jupyter Support
+jupyter
+notebook
+ipykernel
+
+# Development (Optional)
+tqdm
+python-dotenv
